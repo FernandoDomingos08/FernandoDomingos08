@@ -1,37 +1,41 @@
 <!--
-  FEYVELL — Personal GitHub Profile
-  Brand colors:
-  Purple: #7C3AED | Blue: #3B82F6 | Cyan: #22D3EE
+  FERNANDO DOMINGOS | FEYVELL
+  GitHub Profile README
+  Brand palette:
+  Purple #7C3AED | Blue #3B82F6 | Cyan #22D3EE
+  Dark #0B0D10 | Surface #1A1F2E | Text #F8FAFC
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D10,45:1A1F2E,75:5020F4,100:071BE7&height=220&section=header&text=Fernando%20Domingos&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Desenvolvimento%20Front-End%20%7C%20Solu%C3%A7%C3%B5es%20Digitais%20%7C%20FEYVELL&descSize=15&descAlignY=55&descColor=22D3EE" alt="Fernando Domingos — FEYVELL" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D10,45:1A1F2E,75:5020F4,100:071BE7&height=220&section=header&text=Fernando%20Domingos&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Desenvolvimento%20Front-End%20%7C%20Solu%C3%A7%C3%B5es%20Digitais%20%7C%20FEYVELL&descSize=15&descAlignY=55&descColor=22D3EE" alt="Fernando Domingos — FEYVELL"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=22D3EE&center=true&vCenter=true&width=650&lines=Desenvolvimento+Front-End;Interfaces+modernas+e+responsivas;Experi%C3%AAncias+digitais+centradas+no+utilizador;Construindo+a+FEYVELL+%F0%9F%87%A6%F0%9F%87%B4" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=22D3EE&center=true&vCenter=true&width=650&lines=Desenvolvimento+Front-End;Interfaces+modernas+e+responsivas;Experi%C3%AAncias+digitais+centradas+no+utilizador;Construindo+a+FEYVELL" alt="Apresentação animada"/>
 </a>
 
 <br/>
 
 **Tecnologia com propósito. Design com identidade. Soluções com futuro.**
 
-<p>
-  <a href="https://fernandomateusdomingos.netlify.app/">
-    <img src="https://img.shields.io/badge/PORTF%C3%93LIO-5020F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
-  </a>
-  <a href="https://github.com/FernandoDomingos08">
-    <img src="https://img.shields.io/badge/GITHUB-1A1F2E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://github.com/FEYVELL">
-    <img src="https://img.shields.io/badge/FEYVELL-071BE7?style=for-the-badge&logo=github&logoColor=white" alt="Organização FEYVELL"/>
-  </a>
-  <a href="https://wa.me/244921660962">
-    <img src="https://img.shields.io/badge/CONTACTO-22D3EE?style=for-the-badge&logo=whatsapp&logoColor=0B0D10" alt="Contacto"/>
-  </a>
-</p>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=FernandoDomingos08&style=flat-square&color=7C3AED&label=VISITAS+AO+PERFIL" alt="Contador de visitas ao perfil"/>
+<a href="https://fernandomateusdomingos.netlify.app/">
+  <img src="https://img.shields.io/badge/PORTF%C3%93LIO-5020F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
+</a>
+<a href="https://github.com/FernandoDomingos08">
+  <img src="https://img.shields.io/badge/GITHUB-1A1F2E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://github.com/FEYVELL">
+  <img src="https://img.shields.io/badge/FEYVELL-071BE7?style=for-the-badge&logo=github&logoColor=white" alt="Organização FEYVELL"/>
+</a>
+<a href="https://wa.me/244921660962">
+  <img src="https://img.shields.io/badge/CONTACTO-22D3EE?style=for-the-badge&logo=whatsapp&logoColor=0B0D10" alt="WhatsApp"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=FernandoDomingos08&style=for-the-badge&color=7C3AED&label=VISITAS+AO+PERFIL" alt="Contador de visitas ao perfil"/>
 
 </div>
 
@@ -41,39 +45,47 @@
 
 Olá! Sou **Fernando Domingos**, profissional de Tecnologias de Informação, com foco no desenvolvimento Front-End e na criação de experiências digitais modernas.
 
-Gosto de transformar ideias em interfaces intuitivas, responsivas e visualmente consistentes, procurando equilibrar design, funcionalidade, acessibilidade e qualidade técnica.
+Interesso-me pelo desenvolvimento de interfaces intuitivas, responsivas e visualmente consistentes, procurando equilibrar design, funcionalidade, usabilidade e qualidade técnica.
 
-Sou também o fundador da **FEYVELL**, uma iniciativa orientada para o desenvolvimento de soluções digitais, software e tecnologia para empresas.
+Sou também o fundador da **FEYVELL**, uma iniciativa dedicada ao desenvolvimento de soluções digitais, software e tecnologia para empresas.
 
 - 🌍 **Localização:** Angola.
 - 💻 **Foco:** Desenvolvimento Front-End e interfaces web.
 - 🎨 **Interesses:** UI/UX, design de interfaces e experiência do utilizador.
-- 🚀 **Objetivo:** Desenvolver soluções digitais úteis, bem estruturadas e preparadas para evoluir.
-- 🏢 **Empresa:** FEYVELL — soluções digitais e tecnologia para empresas.
+- 🏢 **Empresa:** FEYVELL.
+- 🚀 **Objetivo:** Desenvolver soluções digitais úteis, organizadas e preparadas para evoluir.
 
 > Acredito que uma boa solução digital deve combinar uma experiência simples para o utilizador com uma base técnica organizada e sustentável.
+
+---
 
 ## 🏢 FEYVELL
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5020F4,100:071BE7&height=100&section=header&text=FEYVELL&fontSize=38&fontColor=FFFFFF&animation=fadeIn" alt="FEYVELL — Identidade visual"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:5020F4,100:071BE7&height=110&section=header&text=FEYVELL&fontSize=38&fontColor=FFFFFF&animation=fadeIn" alt="FEYVELL — Soluções digitais"/>
 
 **Soluções digitais. Desenvolvimento de software. Tecnologia para empresas.**
 
 </div>
 
-A FEYVELL é o projeto empresarial que estou a desenvolver com a visão de criar e disponibilizar soluções digitais para responder às necessidades das empresas.
+A FEYVELL é uma iniciativa empresarial em desenvolvimento, com a visão de criar soluções tecnológicas para responder às necessidades das empresas.
 
-A minha visão é construir uma estrutura tecnológica organizada, capaz de crescer gradualmente através de produtos digitais, desenvolvimento de software e serviços tecnológicos.
+O objetivo é construir uma estrutura sustentável, com produtos digitais, ferramentas de negócio e serviços tecnológicos que possam crescer gradualmente.
+
+<div align="center">
 
 <a href="https://github.com/FEYVELL">
-  <img src="https://img.shields.io/badge/Explorar%20a%20organiza%C3%A7%C3%A3o-FEYVELL-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explorar FEYVELL no GitHub"/>
+  <img src="https://img.shields.io/badge/EXPLORAR%20FEYVELL-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explorar FEYVELL"/>
 </a>
+
+</div>
+
+---
 
 ## 🧰 Tecnologias e ferramentas
 
-As tecnologias abaixo representam áreas de trabalho e ferramentas relevantes para o meu percurso. A seleção deve refletir os projetos que utilizo efetivamente, e não apenas tecnologias que conheço de nome.
+Tecnologias relacionadas com o meu trabalho e percurso de desenvolvimento. Esta seleção deve refletir as ferramentas que utilizo efetivamente.
 
 ### Front-End
 
@@ -88,11 +100,11 @@ As tecnologias abaixo representam áreas de trabalho e ferramentas relevantes pa
   <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS"/>
 </p>
 
-### Back-End e dados
+### Back-End e bases de dados
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/REST%20API-0F766E?style=for-the-badge&logoColor=white" alt="REST API"/>
 </p>
@@ -107,49 +119,80 @@ As tecnologias abaixo representam áreas de trabalho e ferramentas relevantes pa
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
 </p>
 
-## 🚀 Projetos e desenvolvimento
+---
 
-### FEYVELL — Business Hub
+## 🚀 Projetos em destaque
 
-Plataforma empresarial em desenvolvimento, concebida para apoiar a organização de operações, a gestão de projetos e a relação com clientes.
+### FEYVELL Business Hub
 
-**Objetivo:** construir uma base tecnológica modular, segura e preparada para evoluir com as necessidades da empresa.
+Plataforma empresarial em desenvolvimento, concebida para apoiar a organização das operações, dos projetos e da relação com clientes.
+
+O objetivo é construir uma base tecnológica modular, segura e preparada para acompanhar o crescimento da empresa.
 
 <a href="https://github.com/FEYVELL">
-  <img src="https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-FEYVELL-7C3AED?style=flat-square&logo=github" alt="Organização FEYVELL"/>
+  <img src="https://img.shields.io/badge/ORGANIZA%C3%87%C3%83O-FEYVELL-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Organização FEYVELL"/>
 </a>
-
-*Nota: o código e os detalhes internos dos repositórios privados não são publicados neste perfil.*
 
 ### Portfólio pessoal
 
-Espaço para apresentar a minha identidade profissional, experiências de desenvolvimento e projetos digitais.
+O meu espaço de apresentação profissional, dedicado à identidade pessoal e aos projetos digitais.
 
 <a href="https://fernandomateusdomingos.netlify.app/">
-  <img src="https://img.shields.io/badge/Visitar%20portf%C3%B3lio-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visitar portfólio"/>
+  <img src="https://img.shields.io/badge/VISITAR%20PORTF%C3%93LIO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visitar portfólio"/>
 </a>
 
-## 📊 GitHub em números
+---
+
+# 📊 GitHub Stats
 
 <div align="center">
 
 <a href="https://github.com/FernandoDomingos08">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=FernandoDomingos08&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=7C3AED&icon_color=22D3EE&text_color=F8FAFC&rank_icon=github" alt="Estatísticas do GitHub"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=FernandoDomingos08&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=7C3AED&icon_color=22D3EE&text_color=F8FAFC&rank_icon=github" alt="Estatísticas do GitHub"/>
+</a>
+<a href="https://github.com/FernandoDomingos08">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=FernandoDomingos08&layout=compact&hide_border=true&bg_color=0B0D10&title_color=7C3AED&text_color=F8FAFC&langs_count=8" alt="Linguagens mais utilizadas"/>
 </a>
 
-<a href="https://github.com/FernandoDomingos08">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandoDomingos08&layout=compact&hide_border=true&bg_color=0B0D10&title_color=7C3AED&text_color=F8FAFC&langs_count=6" alt="Linguagens dos repositórios"/>
-</a>
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=FernandoDomingos08&hide_border=true&background=0B0D10&stroke=7C3AED&ring=7C3AED&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=F8FAFC&dates=94A3B8" alt="Sequência de contribuições"/>
 
 </div>
+
+<p align="center">
+  <sub>Estatísticas geradas dinamicamente a partir dos dados disponíveis no GitHub.</sub>
+</p>
+
+---
+
+# 📈 Atividade no GitHub
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=FernandoDomingos08&hide_border=true&background=0B0D10&stroke=7C3AED&ring=7C3AED&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=F8FAFC&dates=94A3B8" alt="Sequência de contribuições no GitHub"/>
+<a href="https://github.com/FernandoDomingos08">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=FernandoDomingos08&bg_color=0b0d10&color=F8FAFC&line=7C3AED&point=22D3EE&area_color=1A1F2E&area=true&hide_border=true&custom_title=Atividade%20no%20GitHub&radius=8" alt="Gráfico de atividade no GitHub"/>
+</a>
 
 </div>
 
-<sub>As estatísticas dependem dos dados disponibilizados pelo GitHub e da disponibilidade dos serviços externos que geram os cartões.</sub>
+<p align="center">
+  <sub>Gráfico dinâmico de atividade. Os dados dependem das contribuições registadas e visíveis pelo GitHub.</sub>
+</p>
+
+---
+
+# 💡 Random Dev Quote
+
+<div align="center">
+
+<img width="500" src="https://github-readme-quotes-bay.vercel.app/quote?theme=dark&animation=grow_out_in&quoteCategory=programming&borderColor=7C3AED" alt="Citação aleatória sobre programação com animação"/>
+
+<br/>
+
+<sub>Uma citação de programação com apresentação animada e identidade visual escura.</sub>
+
+</div>
 
 ---
 
@@ -161,6 +204,8 @@ Continuo a desenvolver as minhas competências e a trabalhar na criação de sol
 - **Qualidade técnica:** código organizado, manutenção simples e testes adequados.
 - **Visão empresarial:** tecnologia orientada para problemas reais.
 - **Evolução contínua:** aprendizagem, experimentação e melhoria dos projetos.
+
+---
 
 ## 🤝 Vamos conectar-nos?
 
@@ -186,4 +231,4 @@ Estou disponível para conhecer pessoas, trocar ideias sobre tecnologia e acompa
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071BE7,50:5020F4,100:0B0D10&height=120&section=footer" alt="Rodapé com as cores da FEYVELL"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071BE7,50:5020F4,100:0B0D10&height=120&section=footer" alt="Rodapé nas cores da FEYVELL"/>
