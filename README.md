@@ -96,6 +96,7 @@ Design moderno e responsivo focado na experiência do utilizador.
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> GitHub Stats
 <div align="center"><img height="180em" src="https://github-readme-stats.vercel.app/api?username=FernandoDomingos08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0D10&title_color=7C3AED&icon_color=22D3EE&text_color=F8FAFC&ring_color=7C3AED" /> <img height="180em" src="https://streak-stats.demolab.com/?user=FernandoDomingos08&theme=tokyonight&hide_border=true&background=0B0D10&stroke=7C3AED&ring=7C3AED&fire=22D3EE&currStreakLabel=7C3AED&sideLabels=F8FAFC&dates=555555" /><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandoDomingos08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0D10&title_color=7C3AED&text_color=F8FAFC&langs_count=8" /></div>
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FernandoDomingos08/FernandoDomingos08/output/github-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FernandoDomingos08/FernandoDomingos08/output/github-snake.svg" /> <img alt="github-snake" src="https://raw.githubusercontent.com/FernandoDomingos08/FernandoDomingos08/output/github-snake-dark.svg" /> </picture>
 <div align="center">
 Random Dev Quote
 https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight&border=true
@@ -111,11 +112,4 @@ Let's Connect
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> <b>Adoro conectar-me com pessoas</b> — se quiseres dizer <b>olá, terei todo o gosto em conhecer-te!</b>
 
-</div><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1A1F2E,100:0B0D10&height=120&section=footer" /> ```
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FernandoDomingos08/FernandoDomingos08/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FernandoDomingos08/FernandoDomingos08/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/FernandoDomingos08/FernandoDomingos08/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+</div><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1A1F2E,100:0B0D10&height=120&section=footer" /> 
