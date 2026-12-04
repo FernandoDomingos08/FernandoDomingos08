@@ -19,7 +19,6 @@
 
 <div align="center">
 
-<!-- Badges com as cores da FEYVELL -->
 <a href="https://fernandomateusdomingos.netlify.app/">
   <img src="https://img.shields.io/badge/Portfólio-7C3AED?style=for-the-badge&logo=netlify&logoColor=F8FAFC" />
 </a>
@@ -46,23 +45,79 @@
 <!-- ========================================== -->
 <h2 align="center">🚀 Sobre Mim</h2>
 
-```yaml
-nome: Fernando Domingos
-localização: Angola
-área: Tecnologias de Informação
-especialização: Desenvolvimento Front-End
-foco: Interfaces modernas, usabilidade e qualidade técnica
-empresa: FEYVELL
-projeto_atual: FEYVELL Business Hub
-Sou um profissional de TI especializado em Front-End, focado na criação de experiências de utilizador dinâmicas, responsivas e visualmente apelativas. Acredito que um bom software une a qualidade técnica à usabilidade, e é isso que procuro aplicar em cada linha de código que escrevo.
+**Nome:** Fernando Domingos  
+**Localização:** Angola  
+**Área:** Tecnologias de Informação  
+**Especialização:** Desenvolvimento Front-End  
+**Foco:** Interfaces modernas, usabilidade e qualidade técnica  
+**Empresa:** FEYVELL  
+**Projeto Atual:** FEYVELL Business Hub
 
-Atualmente, estou a desenvolver o FEYVELL Business Hub, uma plataforma digital integrada para gestão empresarial, portal de clientes e comunicação.
+Sou um profissional de TI especializado em **Front-End**, focado na criação de experiências de utilizador dinâmicas, responsivas e visualmente apelativas. Acredito que um bom software une a **qualidade técnica** à **usabilidade**, e é isso que procuro aplicar em cada linha de código que escrevo.
 
-<!-- ========================================== --><!-- SECÇÃO: TECH STACK (ESTILO GRELHA) --><!-- ========================================== --><h2 align="center">🛠️ Tech Stack</h2><div align="center"><!-- Grelha Principal de Ícones --><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,html,css,sass,tailwind,postgres,mongodb,docker,aws,githubactions,vercel,git,angular,redis,cloudflare,prometheus,supabase,astro,terraform,figma,mysql&perline=14" />
+Atualmente, estou a desenvolver o **FEYVELL Business Hub**, uma plataforma digital integrada para gestão empresarial, portal de clientes e comunicação.
 
+---
 
+<!-- ========================================== -->
+<!-- SECÇÃO: TECH STACK (ESTILO GRELHA) -->
+<!-- ========================================== -->
+<h2 align="center">🛠️ Tech Stack</h2>
 
-<!-- Badges Personalizados para Tecnologias sem Ícone Oficial --><img src="https://img.shields.io/badge/REST-1A1F2E?style=for-the-badge&logo=fastapi&logoColor=F8FAFC" /> <img src="https://img.shields.io/badge/WebSocket-0B0D10?style=for-the-badge&logo=socket.io&logoColor=F8FAFC" /> <img src="https://img.shields.io/badge/CI/CD-3B82F6?style=for-the-badge&logo=circleci&logoColor=F8FAFC" /> <img src="https://img.shields.io/badge/LLMs-0B0D10?style=for-the-badge&logo=openai&logoColor=F8FAFC" /> <img src="https://img.shields.io/badge/SEO-7C3AED?style=for-the-badge&logo=google-search-console&logoColor=F8FAFC" /> <img src="https://img.shields.io/badge/MCP-22D3EE?style=for-the-badge&logoColor=0B0D10" /> <img src="https://img.shields.io/badge/Canva-3B82F6?style=for-the-badge&logo=canva&logoColor=F8FAFC" /></div>
-📊 Estatísticas do GitHub
-<div align="center"><!-- Cartão de Estatísticas --><img height="180em" src="https://github-readme-stats.vercel.app/api?username=FernandoDomingos08&show_icons=true&theme=dark&bg_color=0B0D10&title_color=22D3EE&icon_color=7C3AED&text_color=F8FAFC&border_color=1A1F2E&hide_border=false&count_private=true" /><!-- Cartão de Linguagens --><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandoDomingos08&layout=compact&theme=dark&bg_color=0B0D10&title_color=22D3EE&text_color=F8FAFC&border_color=1A1F2E&hide_border=false" /></div><div align="center"><!-- Streak Stats --><img src="https://streak-stats.demolab.com/?user=FernandoDomingos08&theme=dark&background=0B0D10&border=1A1F2E&stroke=1A1F2E&ring=7C3AED&fire=22D3EE&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=F8FAFC" /></div><!-- ========================================== --><!-- SECÇÃO: PROJETOS EM DESTAQUE --><!-- ========================================== --><h2 align="center">📂 Projetos em Destaque</h2><div align="center"><a href="https://github.com/FEYVELL/feyvell-business-hub"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=FEYVELL&repo=feyvell-business-hub&theme=dark&bg_color=0B0D10&title_color=22D3EE&icon_color=7C3AED&text_color=F8FAFC&border_color=1A1F2E" /> </a></div>
-<div align="center"><!-- Rodapé --><img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED,3B82F6,22D3EE&height=120&section=footer&text=Obrigado%20pela%20visita!&fontSize=30&fontColor=F8FAFC&animation=twinkling" /></div> 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,html,css,sass,tailwind,postgres,mongodb,docker,aws,githubactions,vercel,git,angular,redis,cloudflare,prometheus,supabase,astro,terraform,figma,mysql&perline=14" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/REST-1A1F2E?style=for-the-badge&logo=fastapi&logoColor=F8FAFC" /> 
+<img src="https://img.shields.io/badge/WebSocket-0B0D10?style=for-the-badge&logo=socket.io&logoColor=F8FAFC" /> 
+<img src="https://img.shields.io/badge/CI/CD-3B82F6?style=for-the-badge&logo=circleci&logoColor=F8FAFC" /> 
+<img src="https://img.shields.io/badge/LLMs-0B0D10?style=for-the-badge&logo=openai&logoColor=F8FAFC" /> 
+<img src="https://img.shields.io/badge/SEO-7C3AED?style=for-the-badge&logo=google-search-console&logoColor=F8FAFC" /> 
+<img src="https://img.shields.io/badge/MCP-22D3EE?style=for-the-badge&logoColor=0B0D10" /> 
+<img src="https://img.shields.io/badge/Canva-3B82F6?style=for-the-badge&logo=canva&logoColor=F8FAFC" />
+
+</div>
+
+---
+
+<!-- ========================================== -->
+<!-- SECÇÃO: ESTATÍSTICAS -->
+<!-- ========================================== -->
+<h2 align="center">📊 Estatísticas do GitHub</h2>
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=FernandoDomingos08&show_icons=true&theme=dark&bg_color=0B0D10&title_color=22D3EE&icon_color=7C3AED&text_color=F8FAFC&border_color=1A1F2E&hide_border=false&count_private=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandoDomingos08&layout=compact&theme=dark&bg_color=0B0D10&title_color=22D3EE&text_color=F8FAFC&border_color=1A1F2E&hide_border=false" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=FernandoDomingos08&theme=dark&background=0B0D10&border=1A1F2E&stroke=1A1F2E&ring=7C3AED&fire=22D3EE&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=3B82F6&sideLabels=3B82F6&dates=F8FAFC" />
+
+</div>
+
+---
+
+<!-- ========================================== -->
+<!-- SECÇÃO: PROJETOS EM DESTAQUE -->
+<!-- ========================================== -->
+<h2 align="center">📂 Projetos em Destaque</h2>
+
+<div align="center">
+
+<a href="https://github.com/FEYVELL/feyvell-business-hub">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FEYVELL&repo=feyvell-business-hub&theme=dark&bg_color=0B0D10&title_color=22D3EE&icon_color=7C3AED&text_color=F8FAFC&border_color=1A1F2E" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED,3B82F6,22D3EE&height=120&section=footer&text=Obrigado%20pela%20visita!&fontSize=30&fontColor=F8FAFC&animation=twinkling" />
+
+</div>
