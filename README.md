@@ -5,10 +5,11 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&random=false&width=600&lines=Desenvolvedor+Front-End;Interfaces+Modernas+e+Experi%C3%AAncias+Digitais;Fundador+da+FEYVELL;Angola+%F0%9F%87%A6%F0%9F%87%B4" alt="Typing SVG" /></a>
 
 <br/>
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/244921660962)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-mateus-domingos-ws08)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fernandomateusdomingos.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-1A1F2E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FernandoDomingos08)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/244921660962)
 ![Profile Views](https://komarev.com/ghpvc/?username=FernandoDomingos08&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)
 
 </div>
