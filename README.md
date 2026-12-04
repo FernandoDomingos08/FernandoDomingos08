@@ -81,3 +81,34 @@ languages:
   - Inglês: ████████████░░░░░░░░  intermédio
 
 mission: "Criar soluções digitais que melhorem a experiência das pessoas."
+Work Experience & Projetos
+🚀 FEYVELL Business Hub — Founder & Developer (2026)
+
+Plataforma digital integrada para gestão empresarial, portal de clientes, autenticação segura e comunicação.
+
+Construído com Astro, React, TypeScript e Supabase.
+
+🌐 Portfólio Pessoal — Front-End Developer
+
+Website pessoal para apresentação de serviços, projetos e contacto profissional.
+
+Design moderno e responsivo focado na experiência do utilizador.
+
+<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> GitHub Stats
+<div align="center"><img height="180em" src="https://github-readme-stats.vercel.app/api?username=FernandoDomingos08&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0D10&title_color=7C3AED&icon_color=22D3EE&text_color=F8FAFC&ring_color=7C3AED" /> <img height="180em" src="https://streak-stats.demolab.com/?user=FernandoDomingos08&theme=tokyonight&hide_border=true&background=0B0D10&stroke=7C3AED&ring=7C3AED&fire=22D3EE&currStreakLabel=7C3AED&sideLabels=F8FAFC&dates=555555" /><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandoDomingos08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0D10&title_color=7C3AED&text_color=F8FAFC&langs_count=8" /></div>
+<div align="center">
+Random Dev Quote
+https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight&border=true
+
+</div>
+<div align="center">
+Let's Connect
+<a href="https://www.linkedin.com/in/fernando-mateus-domingos-ws08"><img src="https://img.shields.io/badge/-Fernando%20Domingos-3B82F6?style=flat&logo=linkedin&logoColor=white"/></a>
+<a href="https://fernandomateusdomingos.netlify.app/"><img src="https://img.shields.io/badge/-Portfolio-7C3AED?style=flat&logo=googlechrome&logoColor=white"/></a>
+<a href="https://github.com/FernandoDomingos08"><img src="https://img.shields.io/badge/-FernandoDomingos08-1A1F2E?style=flat&logo=GitHub&logoColor=white"/></a>
+
+"A minha missão é criar soluções digitais que melhorem a vida das pessoas através da tecnologia."
+
+<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> <b>Adoro conectar-me com pessoas</b> — se quiseres dizer <b>olá, terei todo o gosto em conhecer-te!</b>
+
+</div><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1A1F2E,100:0B0D10&height=120&section=footer" /> ```
